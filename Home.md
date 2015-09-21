@@ -1,7 +1,7 @@
 ## Data Carpentry Workshop
 ### Pre-TDWG
 **September 23-24, 2015**
-<br>**Location:** 
+<br>**Location:** Main conference hall
 <br>**Time:** 9:00am - 4:30pm
 
 Etherpad: https://datacarpentry.etherpad.mozilla.org/82
@@ -32,7 +32,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 ### <a name="team"></a>Planning team
 **Organizer:** Deb Paul
 <br>**Instructors:** Deb Paul, Matt Collins
-<br>**Helpers:** 
+<br>**Helpers:** Libby Ellwood
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
@@ -45,7 +45,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 ## <a name="logistics"></a>Logistics
 
-**Workshop Location:** 
+**Workshop Location:** MMU Hotel and Conference Center, main conference hall
 
 
 Any other logistics information - lunch, internet, etc will be included here. 
