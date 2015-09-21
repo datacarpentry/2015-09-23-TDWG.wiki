@@ -39,7 +39,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 <br> **Skill Level:** Beginner. There are no pre-requisites, and we will assume no prior knowledge about the tools. 
 <br> **Requirements:** Participants must bring a laptop with a few specific software packages installed. 
 <br> **Contact:** Please email <a href=mailto:dpaul@fsu.edu>dpaul@fsu.edu</a> for questions and information not covered here.
-<br> **Twitter:** @datacarpentry
+<br> **Twitter:** #pretdwg2015 @datacarpentry
 <br> **Registration:** Prior registration is required for attending this workshop
 
 
