@@ -32,7 +32,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 ### <a name="team"></a>Planning team
 **Organizer:** Deb Paul
 <br>**Instructors:** Deb Paul, Matt Collins
-<br>**Helpers:** Libby Ellwood
+<br>**Helpers:** Libby Ellwood, Kevin Love
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
