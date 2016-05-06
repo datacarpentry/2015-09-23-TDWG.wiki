@@ -4,7 +4,8 @@
 <br>**Location:** Main conference hall
 <br>**Time:** 9:00am - 4:30pm
 
-Etherpad: https://datacarpentry.etherpad.mozilla.org/82 (defunct, contents sent to us by Mozilla staff - thanks Mozilla)! <br>
+Etherpad: https://datacarpentry.etherpad.mozilla.org/82<br>
+(now defunct, contents sent to us by Mozilla staff - thanks Mozilla)!<br>
 NEW Etherpad: http://pad.software-carpentry.org/Data_Carpentry_pre-TDWG_2015
 
 1. [General Information](#general) <br>
